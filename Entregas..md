@@ -4,4 +4,4 @@
 
 [Segunda entrevista](https://drive.google.com/open?id=1FM2b1Pu39NfijIvICOWxqNrOw5bFxF42)
 
-[SRS Especificacion de requerimiento de software](https://drive.google.com/open?id=15F8xMvZFyBqxgvyTZsZkb6yfq6-bWacU)
+[SRS Especificacion de requerimiento de software](https://drive.google.com/open?id=16SkzT6Rxnjuw1AbqBIGbcg01k9WUFrCC)
