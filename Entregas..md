@@ -10,7 +10,7 @@
 
 [PGP Plan de gestión de proyecto](https://drive.google.com/open?id=1Yaq3XM5UFm_l9bcC0-IzAwMtydebEtNU)
 
-[Diagrama de entidad/relación](https://drive.google.com/open?id=1fXmdHJcJfqZpHAfyuPmRNU7F-YsLO18T)
+[DER Diagrama de entidad/relación](https://drive.google.com/open?id=1fXmdHJcJfqZpHAfyuPmRNU7F-YsLO18T)
 
 # Tercera entrega
 
