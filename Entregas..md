@@ -14,4 +14,4 @@
 
 # Tercera entrega
 
-[DTE Diagrama de transición de estados](https://drive.google.com/open?id=1riJg1UGydPCQqxYX5A6zFsy1VE9UwhU-)
+[DTE Diagrama de transición de estados](https://drive.google.com/open?id=10kv8VMbrWIxdKeunFC8YJP_l4TQr9UYI)
